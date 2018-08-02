@@ -25,6 +25,6 @@
   * Layout is a bit iffy
   * Some inputs too large
 * Overall formatting overhaul
-  * Top Nav not be required
-  * Use sidebar for main navigation and log in; log out; current user;
+  * Top Nav may not be required
+  * Use sidebar for main navigation and log in/log out/current user
   * Display current location at the top of the page in a generic title
