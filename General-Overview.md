@@ -18,9 +18,9 @@
 
 ## To Do's
 * Check for possible GDPR implications
-* ~~ Customer ID verification should be a drop down selector ~~
-* ~~ New field "Customer Banned" needs including ~~
-* ~~ Duplicate customers was an issue due to a change of address ~~
+* ~~Customer ID verification should be a drop down selector~~
+* ~~New field "Customer Banned" needs including~~
+* ~~Duplicate customers was an issue due to a change of address~~
 * Sort out the formatting of client.blade.php
   * Layout is a bit iffy
   * Some inputs too large
