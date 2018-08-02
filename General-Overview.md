@@ -22,9 +22,9 @@
 * New field "Customer Banned" needs including - done
 * Duplicate customers was an issue due to a change of address - done
 * Sort out the formatting of client.blade.php
- * Layout is a bit iffy
- * Some inputs too large
+*- Layout is a bit iffy
+*- Some inputs too large
 * Overall formatting overhaul
- * Top Nav not be required
- * Use sidebar for main navigation and log in; log out; current user;
- * Display current location at the top of the page in a generic title
+*- Top Nav not be required
+*- Use sidebar for main navigation and log in; log out; current user;
+*- Display current location at the top of the page in a generic title
