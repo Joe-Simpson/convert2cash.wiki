@@ -13,7 +13,7 @@
 * Picture (webcam capture or file upload)
 
 ## Buy-back
-# Required fields
+### Required fields
 * Make
 * Model
 * Description
@@ -40,7 +40,7 @@
   * Seize stock
 
 ## Buy-In
-# Required fields
+### Required fields
 * Make
 * Model
 * Description
@@ -59,9 +59,9 @@
 * Selling price
 
 ## Sales
-# Required fields
+### Required fields
 * Operator
-# Process
+### Process
 * Find item from stock
   * Option to add customer details
 * Adjust price (if needed)
@@ -70,9 +70,9 @@
   * Card
 
 ## Deposit Scheme
-# Required fields
+### Required fields
 * Operator
-# Process
+### Process
 * Find item from stock
 * Add customer details
 * Adjust selling price of item
