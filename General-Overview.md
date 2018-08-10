@@ -1,5 +1,5 @@
-## Customers
-### Required Fields
+## Clients
+### Required fields
 * First Name
 * Surname
 * Title
@@ -8,11 +8,12 @@
 * Date of Birth
 * Phone number
 * Id [drop down selector]
-* Customer Banned
+* Client banned
 * Notes
 * Picture (webcam capture or file upload)
 
 ## Buy-back
+# Required fields
 * Make
 * Model
 * Description
@@ -39,6 +40,7 @@
   * Seize stock
 
 ## Buy-In
+# Required fields
 * Make
 * Model
 * Description
@@ -57,8 +59,9 @@
 * Selling price
 
 ## Sales
+# Required fields
 * Operator
-
+# Process
 * Find item from stock
   * Option to add customer details
 * Adjust price (if needed)
@@ -67,8 +70,9 @@
   * Card
 
 ## Deposit Scheme
+# Required fields
 * Operator
-
+# Process
 * Find item from stock
 * Add customer details
 * Adjust selling price of item
